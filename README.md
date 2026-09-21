@@ -43,3 +43,8 @@ pytest -v
 ---
 
 <!-- Future sessions: add a new "## PW<n> — Lab <X>" section below. -->
+## PW1 --- Lab B
+
+- **Data summary:** The observed data shows the radioactive decay process over time, with the number of remaining nuclei decreasing exponentially.
+- **Comparison:** The observed data points closely match the theoretical curve of the analytical decay law.
+- **Snakemake pipeline:** The Snakemake pipeline automatically builds `figure.png` from `decay_observed.csv` using `plot.py` whenever the input data or script is updated.
