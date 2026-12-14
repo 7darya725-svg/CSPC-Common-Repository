@@ -48,3 +48,8 @@ pytest -v
 - **Data summary:** The observed data shows the radioactive decay process over time, with the number of remaining nuclei decreasing exponentially.
 - **Comparison:** The observed data points closely match the theoretical curve of the analytical decay law.
 - **Snakemake pipeline:** The Snakemake pipeline automatically builds `figure.png` from `decay_observed.csv` using `plot.py` whenever the input data or script is updated.
+## PW2 / Lab A
+- **Mean acceleration:** `-8.5797 m/s^2`
+- **Std acceleration:** `28.7161 m/s^2`
+- **Max position difference (recovered vs. original):** `0.7846 m`
+- **Generated plot:** `PW2/Lab A/motion.png`
