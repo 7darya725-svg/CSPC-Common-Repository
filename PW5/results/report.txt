@@ -1,0 +1,7 @@
+Earthquake Summary Report
+========================
+seismogram_A: t_P=64.88 s, t_S=77.34 s, R=106.96 km, PGV=0.106996 cm/s, M=3.743
+seismogram_B: t_P=41.89 s, t_S=49.04 s, R=61.38 km, PGV=0.157051 cm/s, M=3.607
+
+Closest earthquake: seismogram_B (R = 61.38 km)
+Strongest earthquake: seismogram_A (M = 3.743)

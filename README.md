@@ -62,3 +62,6 @@ pytest -v
 
 ## PW3
 See [PW3/README.md](PW3/README.md) for the full analysis, plots, and conclusions.
+
+## PW5
+See [PW5/README.md](PW5/README.md) for seismogram signal processing, arrival times, distance and magnitude calculations, Snakemake workflow, and plots.
