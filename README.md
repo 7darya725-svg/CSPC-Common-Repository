@@ -53,3 +53,9 @@ pytest -v
 - **Std acceleration:** `28.7161 m/s^2`
 - **Max position difference (recovered vs. original):** `0.7846 m`
 - **Generated plot:** `PW2/Lab A/motion.png`
+
+## PW2 / Lab B
+- **Warmup (`PW2/Lab B/warmup.py`):** Compared Gradient Descent, Newton's method (`dg(x) = 0` with `d2g` sign check), and SLSQP on $f(x) = (x - 3)^2 + 1$ (from $x_0 = 0$) and $g(x) = x^4 - 3x^2 + x + 5$ (from $x_0 = 0$ and $x_0 = 2$). On $g(x)$ from $x_0 = 2$, Gradient Descent and Newton converged to a local minimum near $x \approx 1.1309$ ($g''(x) \approx +9.3472 > 0$, $g(x) \approx 3.9298$), whereas SLSQP found a lower minimum near $x \approx -1.3006$ ($g(x) \approx 1.4861$).
+- **Kinetics (`PW2/Lab B/kinetics.py`):** Fitted first-order decay to `kinetics.csv` using SLSQP (`bounds=[(0, 5)]`, `x0=0.5`), obtaining $k \approx 0.261761$ and saving `PW2/Lab B/kinetics.png`.
+- **Equilibrium (`PW2/Lab B/equilibrium.py`):** Solved equilibrium extent $x$ for $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$ using both Newton and SLSQP, obtaining $x \approx 0.666667$ ($0.3333\text{ mol}$ $\text{H}_2$, $0.3333\text{ mol}$ $\text{I}_2$, $1.3333\text{ mol}$ $\text{HI}$) and saving `PW2/Lab B/equilibrium.png`.
+- **Titration (`PW2/Lab B/titration.py`):** Found the equivalence point from the maximum of $dpH/dV$ on `titration.csv` at $50.00\text{ mL}$ ($\text{pH} = 7.00$, max slope $4.0000$) and saved `PW2/Lab B/titration.png`.
