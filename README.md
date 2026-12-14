@@ -59,3 +59,6 @@ pytest -v
 - **Kinetics (`PW2/Lab B/kinetics.py`):** Fitted first-order decay to `kinetics.csv` using SLSQP (`bounds=[(0, 5)]`, `x0=0.5`), obtaining $k \approx 0.261761$ and saving `PW2/Lab B/kinetics.png`.
 - **Equilibrium (`PW2/Lab B/equilibrium.py`):** Solved equilibrium extent $x$ for $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$ using both Newton and SLSQP, obtaining $x \approx 0.666667$ ($0.3333\text{ mol}$ $\text{H}_2$, $0.3333\text{ mol}$ $\text{I}_2$, $1.3333\text{ mol}$ $\text{HI}$) and saving `PW2/Lab B/equilibrium.png`.
 - **Titration (`PW2/Lab B/titration.py`):** Found the equivalence point from the maximum of $dpH/dV$ on `titration.csv` at $50.00\text{ mL}$ ($\text{pH} = 7.00$, max slope $4.0000$) and saved `PW2/Lab B/titration.png`.
+
+## PW3
+See [PW3/README.md](PW3/README.md) for the full analysis, plots, and conclusions.
